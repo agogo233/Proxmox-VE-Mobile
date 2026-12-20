@@ -56,6 +56,7 @@ The app ships string resources for these locales:
 - Default (`values`): English
 - `values-de`: German
 - `values-es`: Spanish
+- `values-zh`: Chinese
 
 Localization is resource-based through Android `strings.xml` files. New locale additions should preserve string names, placeholders, format specifiers, and escaping so translations remain behaviorally identical to the default resources.
 

@@ -12,7 +12,8 @@ class LocalizationConsistencyTest {
         val defaultStrings = readStrings("src/main/res/values/strings.xml")
         val localizedFiles = listOf(
             "src/main/res/values-de/strings.xml",
-            "src/main/res/values-es/strings.xml"
+            "src/main/res/values-es/strings.xml",
+            "src/main/res/values-zh/strings.xml"
         )
 
         localizedFiles.forEach { path ->
